@@ -1,0 +1,9 @@
+Flask
+Flask-PyMongo
+Flask-JWT-Extended
+flask-bcrypt
+python-dotenv
+Flask-CORS
+gunicorn
+pymongo
+firebase-admin
